@@ -1,0 +1,7 @@
+Main.java
+input.txt
+output.txt
+*.class
+.DS_Store
+.idea/
+.vscode/
