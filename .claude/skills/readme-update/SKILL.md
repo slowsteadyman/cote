@@ -1,7 +1,6 @@
 ---
 name: readme-update
 description: 저장소의 git 커밋 로그를 바탕으로 README.md의 Log 섹션을 다시 만든다. 커밋마다 날짜/시각, 메시지, 변경된 파일로 가는 링크를 불렛 하나로 묶고, 문제 풀이/공부/스킬·환경 세 카테고리로 나눈다. 사용법 /readme-update
-disable-model-invocation: true
 ---
 
 # readme-update
