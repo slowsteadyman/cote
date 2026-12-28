@@ -48,4 +48,12 @@ git 커밋 로그를 README.md의 `## Log` 섹션으로 변환하는 스킬. 커
    <불렛 리스트>
    ```
 
-6. 변경된 `README.md`만 커밋하거나 푸시하지 않는다. 파일만 수정하고 사용자에게 커밋/푸시 여부를 확인한다.
+6. `README.md`가 변경됐으면 바로 커밋하고 `main`에 푸시한다. 다른 파일이 섞이지 않도록 경로를 지정한다.
+
+   ```bash
+   git add -- 'README.md'
+   git commit -m 'readme: 커밋 로그 반영'
+   git push origin main
+   ```
+
+   변경 사항이 없으면 커밋하지 않고 그대로 알린다.
