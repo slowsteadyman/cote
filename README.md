@@ -4,6 +4,10 @@
 
 ## Log
 
+- [`2026-12-28 17:45`](.claude/skills/readme-update/SKILL.md) readme-update: README 변경 시 자동 커밋/푸시하도록 변경
+- [`2026-12-28 17:44`](.claude/skills/readme-update/SKILL.md) readme-update 스킬 추가
+- [`2026-12-28 17:43`](README.md) README: 로그를 날짜 포함 불렛 + 파일 링크 형식으로 변경
+- [`2026-12-28 17:41`](README.md) README: 커밋 로그 기반 변경 이력 추가
 - [`2026-12-28 17:38`](.claude/skills/cote/SKILL.md) cote: cote-alt 스킬을 cote로 통합
 - [`2026-12-28 17:35`](boj/11003_2.java) boj 11003. 2트. 스택과 큐로 생각하지 말고 그냥 덱의 앞뒤로 생각하니까 더 헷갈리지 않는 것 같다.
 - [`2026-12-28 17:12`](study-during-cote/Deque.md) deque 이해
