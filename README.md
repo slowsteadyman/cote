@@ -24,6 +24,7 @@
 
 ### 스킬, 환경 설정
 
+- [`2026-12-29 15:45`](https://github.com/slowsteadyman/cote/commit/815061a7fd21b12f81234d76f03a35dbaefe21f8) readme-update: 스킬/환경 설정 링크를 파일 링크 대신 커밋 링크로 변경
 - [`2026-12-29 14:25`](https://github.com/slowsteadyman/cote/commit/d155a10d78de69848a6dbfd3c84ca12c2c7071c1) cote: 나머지를 코드 수정 지시로 오해하지 않도록 명시
 - [`2026-12-28 17:52`](https://github.com/slowsteadyman/cote/commit/3eb53f7ee9c0c1291a8ebcf642c621c54da9b601) readme-update: 모델이 자동으로 실행할 수 있도록 disable-model-invocation 제거
 - [`2026-12-28 17:51`](https://github.com/slowsteadyman/cote/commit/ce54f179a229ab5f4b7e5cb4a7093fe105217be7) cote: 커밋 성공 시 readme-update 스킬 실행하도록 추가
