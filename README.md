@@ -23,6 +23,7 @@
 
 ### 스킬, 환경 설정
 
+- [`2026-12-29 14:25`](.claude/skills/cote/SKILL.md) cote: 나머지를 코드 수정 지시로 오해하지 않도록 명시
 - [`2026-12-28 17:52`](.claude/skills/readme-update/SKILL.md) readme-update: 모델이 자동으로 실행할 수 있도록 disable-model-invocation 제거
 - [`2026-12-28 17:51`](.claude/skills/cote/SKILL.md) cote: 커밋 성공 시 readme-update 스킬 실행하도록 추가
 - [`2026-12-28 17:49`](.claude/skills/readme-update/SKILL.md) readme: Log 섹션을 문제 풀이/틈새 공부/스킬·환경 설정으로 분류
