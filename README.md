@@ -24,15 +24,15 @@
 
 ### 스킬, 환경 설정
 
-- [`2026-12-29 14:25`](.claude/skills/cote/SKILL.md) cote: 나머지를 코드 수정 지시로 오해하지 않도록 명시
-- [`2026-12-28 17:52`](.claude/skills/readme-update/SKILL.md) readme-update: 모델이 자동으로 실행할 수 있도록 disable-model-invocation 제거
-- [`2026-12-28 17:51`](.claude/skills/cote/SKILL.md) cote: 커밋 성공 시 readme-update 스킬 실행하도록 추가
-- [`2026-12-28 17:49`](.claude/skills/readme-update/SKILL.md) readme: Log 섹션을 문제 풀이/틈새 공부/스킬·환경 설정으로 분류
-- [`2026-12-28 17:45`](.claude/skills/readme-update/SKILL.md) readme-update: README 변경 시 자동 커밋/푸시하도록 변경
-- [`2026-12-28 17:44`](.claude/skills/readme-update/SKILL.md) readme-update 스킬 추가
-- [`2026-12-28 17:43`](README.md) README: 로그를 날짜 포함 불렛 + 파일 링크 형식으로 변경
-- [`2026-12-28 17:41`](README.md) README: 커밋 로그 기반 변경 이력 추가
-- [`2026-12-28 17:38`](.claude/skills/cote/SKILL.md) cote: cote-alt 스킬을 cote로 통합
-- [`2026-12-21 18:05`](.claude/skills/cote/SKILL.md) cote: 대상 파일 존재 시 cote-alt 안내하도록 가드 추가
-- [`2026-12-17 14:01`](.claude/skills/cote/SKILL.md) gitignore 추가, cote 스킬 공개
+- [`2026-12-29 14:25`](https://github.com/slowsteadyman/cote/commit/d155a10d78de69848a6dbfd3c84ca12c2c7071c1) cote: 나머지를 코드 수정 지시로 오해하지 않도록 명시
+- [`2026-12-28 17:52`](https://github.com/slowsteadyman/cote/commit/3eb53f7ee9c0c1291a8ebcf642c621c54da9b601) readme-update: 모델이 자동으로 실행할 수 있도록 disable-model-invocation 제거
+- [`2026-12-28 17:51`](https://github.com/slowsteadyman/cote/commit/ce54f179a229ab5f4b7e5cb4a7093fe105217be7) cote: 커밋 성공 시 readme-update 스킬 실행하도록 추가
+- [`2026-12-28 17:49`](https://github.com/slowsteadyman/cote/commit/638136c4ad0367bcfc666aab0d72abf36b8a09a1) readme: Log 섹션을 문제 풀이/틈새 공부/스킬·환경 설정으로 분류
+- [`2026-12-28 17:45`](https://github.com/slowsteadyman/cote/commit/2ef64bc3f104668c1eb45e4903aad6d0a47eaf9e) readme-update: README 변경 시 자동 커밋/푸시하도록 변경
+- [`2026-12-28 17:44`](https://github.com/slowsteadyman/cote/commit/059304e1c603f4604bf4a87b89d6fecdc239280f) readme-update 스킬 추가
+- [`2026-12-28 17:43`](https://github.com/slowsteadyman/cote/commit/92fc4bd02af27dae0ad458e329a18236c3d31a45) README: 로그를 날짜 포함 불렛 + 파일 링크 형식으로 변경
+- [`2026-12-28 17:41`](https://github.com/slowsteadyman/cote/commit/7e3e4ffcfd781eb51c8f198a8e9926752395cb26) README: 커밋 로그 기반 변경 이력 추가
+- [`2026-12-28 17:38`](https://github.com/slowsteadyman/cote/commit/f18e5752c8a59dcaa98483d91161d9fe1298033b) cote: cote-alt 스킬을 cote로 통합
+- [`2026-12-21 18:05`](https://github.com/slowsteadyman/cote/commit/2deb2497c8c3e6412752c46ddc7f20e29ca2788f) cote: 대상 파일 존재 시 cote-alt 안내하도록 가드 추가
+- [`2026-12-17 14:01`](https://github.com/slowsteadyman/cote/commit/8571318c002d978256e8cc3cf9ca51efdf0cff9d) gitignore 추가, cote 스킬 공개
 - `2026-12-11 22:44` Initial commit
